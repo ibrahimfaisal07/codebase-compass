@@ -18,7 +18,7 @@ app.include_router(health_router)
 @app.get("/")
 async def root() -> dict[str, str]:
     return {
-        "message": f"{settings.app_name} API is running", 
+        "message": f"{settings.app_name} API is running very nicely :)", 
         "docs": "/docs", 
         "health": "/health"
     }

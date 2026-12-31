@@ -1,5 +1,23 @@
 # Codebase Compass
 -----------
+## Docker Run
+```
+open docker desktop then:
+
+# --- NO NEED--
+# Build the image and name it "codebase-compass"
+docker build -t codebase-compass .
+
+# Run a container from that image, passing your .env and mapping port 8000
+docker run --rm --env-file .env -p 8000:8000 codebase-compass
+# -----
+
+# Compose the whole thing
+docker compose up
+
+# Compose automatically builds the image the first time; later, use docker compose up --build whenever you change Dockerfile or pyproject.toml, and docker compose down to stop and clean up.
+```
+
 ## Description
 Ai Powered knowledge assistant for software repos. Client wants developers to give the application a codebase then ask questions about it in plain english. Client wants the application to understnd the repo well enough to retrieve relevant sections of code and explain what they do, and he wants it to show exactly where it finds its information.
 
