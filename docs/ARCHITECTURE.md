@@ -112,7 +112,7 @@ A valid citation does not prove the chunk supports the claim. Check that by hand
 
 ## 9. Build order
 
-- [ ] **1. Foundation:** Compose, FastAPI, `/health`, first migration, CI
+- [x] **1. Foundation:** Compose, FastAPI, `/health`, first migration, CI
 - [ ] **2. Ingestion:** safe ZIP extraction with tests, then parsing and line numbers
 - [ ] **3. Retrieval:** embeddings, both searches, RRF
 - [ ] **4. Answers:** Ollama, structured output, citation checks, refusal

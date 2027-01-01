@@ -16,6 +16,7 @@ dependencies = [
     "psycopg[binary]>=3.2.0",
     "alembic>=1.14.0",
     "httpx>=0.28.0",
+    "pgvector>=0.3.6"
 ]
 
 [project.optional-dependencies]
@@ -34,6 +35,9 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP"]
+
+[tool.ruff.lint.isort]
+known-third-party = ["alembic"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
